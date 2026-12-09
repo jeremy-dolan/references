@@ -225,7 +225,7 @@ Summary of the old-style ambiguous path modes:
 |---|---|---|---|
 | `git reset [<commit>] -- <path>`  | commit (default `HEAD`) | index              | git restore -S [--source=<commit>] <path>
 | `git checkout -- <path>`          | index                   | worktree           | git restore --overlay¹ <path>
-| `git checkout <commit> -- <path>` | commit                  | index and worktree | git restore --overlay¹ -SW [--source=<commit>] <path>
+| `git checkout <commit> -- <path>` | commit                  | index and worktree | git restore --overlay¹ -SW --source=<commit> <path>
 
 ¹: Path-mode `checkout` defaults to `--overlay`, which preserves tracked paths
 absent from the source commit. `git restore` removes those paths by default.
