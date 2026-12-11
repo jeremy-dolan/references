@@ -20,6 +20,7 @@ r old=new git             # run most recent command starting with git, replacing
                           # r is just `fc -e -` (null editor), or equivalently, `fc -s`
 fc -5 -1                  # opens the previous five commands together in $EDITOR
                           # reorder, fix, add loops and after :wq the whole block is executed
+                          # NB: in Vim, :cq quits with exit status 1, preventing command execution
 ```
 
 ## history expansion
